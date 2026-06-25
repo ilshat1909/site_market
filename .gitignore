@@ -1,0 +1,15 @@
+# deps
+node_modules/
+# build
+dist/
+.astro/
+# env / secrets
+.env
+.env.*
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# temp assets test
+assets/fotos/test*.jpg
